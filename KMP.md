@@ -35,7 +35,7 @@ private void PreprocessLPS(string s, int[] lps)
     {
         if (s[i] == s[j])
         {
-            lps[j] = i++;
+            lps[j] = ++i;
             j++;
         }
         else if (lps[i] == 0) j++;
