@@ -8,7 +8,7 @@ Runs in O(n) avg/worst case time complexity.
 - Implemented by preprocessing the pattern and constructing a longest prefix which is also a suffix (LPS).
 
 
-## Form the LPS of the pattern
+## LPS
 
 > Example s: "acccbaaacccbaac"
 lps for s: [0,0,0,0,0,1,1,1,2,3,4,5,6,7,2]
@@ -45,7 +45,7 @@ private void PreprocessLPS(string s, int[] lps)
 ```
 
 
-## Use LPS to find the pattern
+## Pattern Matching
 
 > Example text: "mississippi", pattern: "issip", lps on pattern [0,0,0,1,0]
 
